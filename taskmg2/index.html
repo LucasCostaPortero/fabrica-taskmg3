@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskMG2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>TaskMG2</h1>
+
+<div class="formulario">
+    <input type="text" id="titulo" placeholder="Título">
+    <input type="text" id="descricao" placeholder="Descrição">
+    <input type="datetime-local" id="dataHora">
+    <button onclick="criarTarefa()">+ Criar Tarefa</button>
+</div>
+
+<div class="quadro">
+
+    <div class="coluna" ondrop="soltar(event)" ondragover="permitirSoltar(event)"></div>
+
+    <div class="coluna" ondrop="soltar(event)" ondragover="permitirSoltar(event)"></div>
+
+    <div class="coluna" ondrop="soltar(event)" ondragover="permitirSoltar(event)"></div>
+
+    <div class="coluna" ondrop="soltar(event)" ondragover="permitirSoltar(event)"></div>
+
+    <div class="coluna" ondrop="soltar(event)" ondragover="permitirSoltar(event)"></div>
+
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="popup" onclick="fecharPopup()">
+    <div class="popup-conteudo" onclick="event.stopPropagation()">
+        <h2 id="popupTitulo"></h2>
+        <p id="popupDescricao"></p>
+        <small id="popupData"></small>
+
+        <br><br>
+
+        <button onclick="concluirTarefa()">Concluir tarefa</button>
+        <button onclick="fecharPopup()">Fechar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
